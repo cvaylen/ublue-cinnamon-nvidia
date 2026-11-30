@@ -1,2 +1,5 @@
 [org.cinnamon.desktop.wm.preferences]
 mouse-button-modifier=''
+
+[org.cinnamon]
+calendar-backend='eds'
